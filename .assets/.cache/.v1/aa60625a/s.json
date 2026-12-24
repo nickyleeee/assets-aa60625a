@@ -1,1 +1,1 @@
-{"run":"51589986727","url":"","port":"","health":"","restarts":0,"up":20728,"ts":1798137887,"status":"running","err":"Traceback (most recent call last):","next":"GNUHHO/assets-aa60625a","next_ts":1798137887}
+{"run":"51589986727","url":"","port":"","health":"","restarts":0,"up":21013,"ts":1798138172,"status":"stopped","err":"Traceback (most recent call last):","next":"GNUHHO/assets-aa60625a","next_ts":1798137887}
